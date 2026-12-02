@@ -1,0 +1,6 @@
+sum = 0
+for numbers in range(10):
+  numbers = int(input("enter an integer to sum: "))
+  sum += numbers
+print("the sum of this numbers is",sum)
+

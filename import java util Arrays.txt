@@ -1,0 +1,11 @@
+import java.util.Arrays;
+import java.util.Scanner;
+
+    public class ArrayLergest{
+        public static void maid(String[]muazzam){
+
+            int [] array = new int[8];
+            int counter = 0;
+            int largest = 0;
+        }
+    }

@@ -1,0 +1,76 @@
+y = 3
+print('x =', x)
+print('Value of', x, '+', x, 'is', (x + x))
+print('x =')
+print((x + y), '=', (y + x))
+
+#castype
+rating = input('Enter an integer rating between 1 and 10:\n')
+
+grade = int(input("enter your grade:\n"))
+if grade >= 90:
+ print ("congratulation your score earns you grade 'A' in this course\n{you did it my boyyyyy}")
+   
+print (2 + 2.5)
+print (2 - 2.5)
+print (2 * 2.5)
+print (2 / 2.5)
+print (2 // 2.5)
+print (27.5 ** 2)
+
+number = int(input("enter an integer number:\n"))
+if number % 2 == 0:
+    print ("even Number")
+else: 
+     print ("odd Number")
+     
+number1 = 1024
+number2 = 2
+if number1 % 4 == 0:
+    print("1024 is a multiple by 4") 
+if number2 % 10 != 0:
+     print("2 is not a multiple by 10")
+     
+for number in range(6):
+  squre =…
+print('Hello, world!')
+
+for number in range(6):
+  squre = number ** 2
+  cube = number ** 3
+  print (number, squre, cube,)
+  
+  
+number1 = int (input ('enter your first number:\n'))
+number2 = int (input ('your second number:\n'))
+number3 = int (input('enter you age:\n'))
+a = max((number1, number2, number3))
+b = min((number1, number2, number3))
+
+print(f"the smallest number from your goddanm choice is\n{b}\nand the biggest number from your motherfuking choice is \n{a} \nyou know im sayiiiiing")
+
+
+grade = int(input('enter your grade::'))
+
+print('x =', x)
+print('Value of', x, '+', x, 'is', (x + x))
+print('x =')
+print((x + y), '=', (y + x))
+[8:17 AM, 11/18/2026] Muazzam: number = int(input("Enter a five-digit number: "))
+
+digit1 = number // 10000
+digit2 = (number // 1000) % 10
+digit3 = (number // 100) % 10
+digit4 = (number // 10) % 10
+digit5 = number % 10
+
+print(digit1, digit2, digit3, digit4, digit5)
+
+
+
+power = 0
+for digit in reversed():
+
+    decimal += int(digit) * (2 ** power)
+
+    

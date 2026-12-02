@@ -1,0 +1,13 @@
+public class ArraySpecial{
+    public static int[] reverseArray(int[] Array){
+        
+        int [] reversedNumbers = new String[Array.length];
+        int reversedIndex = 0;
+        
+        for(int index = Array.length-1; index >= 0; index--){
+            reversedTexts[reversIndex]= Array[index];
+        reversedIndex++
+        }   
+
+}
+}

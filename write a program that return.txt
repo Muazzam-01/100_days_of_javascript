@@ -1,0 +1,17 @@
+// write a program that return a reversed string
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class reverseArrayTask{
+    public static String [] reverseArray(String[]text){
+        Scanner inputs = new Scanner(System.in);
+
+         int [] array = new String[array.length]
+            int userInput = inputs.nextLine();
+
+         for(int index = 1; index < userInput.length; index++){
+            
+         }      
+    }
+} 

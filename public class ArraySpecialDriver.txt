@@ -1,0 +1,13 @@
+public class ArraySpecialDriver{
+        public static void maid(String[] args){
+   int [] numbers = {1,3,2,7};
+   String [] names ={"quantum","avengers","oracles","silicon","valley"};
+   char [] characters = {'g','r','a','c','e'};
+   short [] shortZise = {1,2,3,4,5};
+
+   int [] numbersReversed = tool.reverseArray(numbers);
+
+
+
+
+}
